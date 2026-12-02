@@ -5,10 +5,9 @@
 **Date:** September 16, 2026, 12:00 PM EDT (America/Detroit)  
 **Format:** Webinar (Zoom)  
 **Webinar ID:** 967 4791 2271  
-**Passcode:** 624749  
 **Registration/Join URL:** <https://www.softed.com/webinars/brownfield-vs.-greenfield-ai-same-tools-different-playbooks>
 
-**Zoom Join Link:** <https://zoom.us/w/96747912271?tk=wqLuo5iBnMYSdtTDsXzowHZk80wHGO4eZpoanl_tfAU.DQkAAAAWhp_8TxZVSkNzS3VCT1JCR3pRNEcteFUyekN3AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA&pwd=5IL3OiWtg6An6bxoagEkbri7NuovKC.1&uuid=WN_lDpV0xeZSUOS4u6hFCm8gQ>
+**Zoom Join Link:** <https://zoom.us/w/96747912271>
 
 **APA Citation:** SoftEd. (2026, September 16). *Brownfield vs. greenfield AI: Same tools, different playbooks* [Webinar]. Retrieved from <https://www.softed.com/webinars/brownfield-vs.-greenfield-ai-same-tools-different-playbooks>
 
