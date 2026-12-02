@@ -79,3 +79,10 @@
 2026-12-02 13:17:55 - Link it to the speaker, too.  Mark Chris as presenter adn Lara as facilitator in notes.
 2026-12-02 13:17:59 - stage and commit
 2026-12-02 13:19:46 - Do choice 1 then retry
+2026-12-02 14:28:11 - From this directory, what is JEV?
+2026-12-02 14:29:22 - Add note mentioning that Llewellyn suggested Jev for the work flow that Nitsan is doing for CV generation.  Add typesafe.ai.  Give history of that site, and summary of it near the mention of Jev and TypeSafe.ai.
+2026-12-02 14:36:31 - <https://typesafe.ai/blog/series-ai>
+2026-12-02 14:40:50 - Suggest some use cases for Jev.
+2026-12-02 14:44:45 - stage commit push.  But first, put a shorter version of the Jev use case in the notes under "Jev for CV/resume" section.
+2026-12-02 15:06:12 - stage commit push
+2026-12-02 15:06:31 - again
