@@ -1,38 +1,21 @@
 # Session notes
 
-Times are Eastern. The event runs 12:00 - 5:00 PM ET on Zoom. The page lists eight 30-minute sessions but gives no session times, so every slot is TBD until the agenda is published.
+Times are Eastern. The event runs 12:00 - 5:00 PM ET on Zoom. Times and speakers come from the published Agenda on the SoftEd event page (softed.com/tpm-live-december-2026).
 
 ## Sessions
 
-- 01 · 12:00 PM · Veera Kyabarsi
-  [The AI-Powered TPM: Build, Automate, and Multiply Your Impact](session_notes/01-1200-veera-kyabarsi-the-ai-powered-tpm-build.md)
-
-- 02 · 12:30 PM · Krunal Naik
-  [TPM to Engineering Leadership](session_notes/02-1230-krunal-naik-tpm-to-engineering-leadership.md)
-
-- 03 · 1:00 PM · Rachel Johnston
-  [After Agile, Iteration Stays - How Program Management Keeps Changing](session_notes/03-1300-rachel-johnston-after-agile-iteration-stays-how.md)
-
-- 04 · 1:30 PM · Christopher Sullivan
-  [Durable, Shared Context Layers for Agentic Delivery](session_notes/04-1330-christopher-sullivan-durable-shared-context-layers-for.md)
-
-- 05 · 2:00 PM · Todd Borgmeier
-  [Architecting the Modern PMO: Leading Through Matrixed Complexity and Tooling Chaos](session_notes/05-1400-todd-borgmeier-architecting-the-modern-pmo-leading.md)
-
-- 06 · 2:30 PM · Rob Sterry
-  [The Evolution of the TPM: From Program Management to AI-Enabled Delivery](session_notes/06-1430-rob-sterry-the-evolution-of-the-tpm.md)
-
-- 07 · 3:00 PM · Michael Götz
-  [You vs the Agent: Who Should Make the Call?](session_notes/07-1500-michael-gotz-you-vs-the-agent-who.md)
-
-- 08 · 3:30 PM · Debra Siegel
-  [The First 90 Days: How a program manager with an arts background survived the TPM learning curve](session_notes/08-1530-debra-siegel-the-first-90-days-how.md)
-
-- 09 · 4:00 PM · Sarika Chadha
-  [The Many Flavors of the TPM Role: Building a Career in Technical Program Leadership](session_notes/09-1600-sarika-chadha-the-many-flavors-of-the.md)
-
-- 10 · 4:30 PM · Mo Nuristani
-  [TBD](session_notes/10-1630-mo-nuristani-tbd.md)
+| Session | Time  | Duration | Speaker              | Title                                                                                                                                                             |
+|---------|-------|----------|----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 01      | 12:10 | 30       | Rob Sterry           | [The Evolution of the TPM: From Program Management to AI-Enabled Delivery](session_notes/01-1210-rob-sterry-the-evolution-of-the-tpm.md)                          |
+| 02      | 12:40 | 20       | Athmika Vishvesh     | [Doer to Driver: Building Influence as a TPM](session_notes/02-1240-athmika-vishvesh-doer-to-driver.md)                                                           |
+| 03      | 1:00  | 30       | Krunal Naik          | [TPM to Engineering Leadership](session_notes/03-1300-krunal-naik-tpm-to-engineering-leadership.md)                                                               |
+| 04      | 1:30  | 30       | Rachel Johnston      | [After Agile, Iteration Stays - How Program Management Keeps Changing](session_notes/04-1330-rachel-johnston-after-agile-iteration-stays-how.md)                  |
+| 05      | 2:00  | 20       | Todd Borgmeier       | [Architecting the Modern PMO: Leading Through Matrixed Complexity and Tooling Chaos](session_notes/05-1400-todd-borgmeier-architecting-the-modern-pmo-leading.md) |
+| 06      | 2:30  | 30       | Michael Götz         | [You vs the Agent: Who Should Make the Call?](session_notes/06-1430-michael-gotz-you-vs-the-agent-who.md)                                                         |
+| 07      | 3:00  | 20       | Debra Siegel         | [The First 90 Days: How a program manager with an arts background survived the TPM learning curve](session_notes/07-1500-debra-siegel-the-first-90-days-how.md)   |
+| 08      | 3:20  | 30       | Christopher Sullivan | [Durable, Shared Context Layers for Agentic Delivery](session_notes/08-1520-christopher-sullivan-durable-shared-context-layers-for.md)                            |
+| 09      | 3:50  | 20       | Sarika Chadha        | [The Many Flavors of the TPM Role: Building a Career in Technical Program Leadership](session_notes/09-1550-sarika-chadha-the-many-flavors-of-the.md)             |
+| 10      | 4:10  | 20       | Veera Kyabarsi       | [The AI-Powered TPM: Build, Automate, and Multiply Your Impact](session_notes/10-1610-veera-kyabarsi-the-ai-powered-tpm-build.md)                                 |
 
 ## Bios
 
@@ -53,6 +36,14 @@ Mo Nuristani is a technology leader, AI strategist, and entrepreneur with over 2
 Passionate about the intersection of AI, technology, and human potential, Mo is focused on reimagining how work gets done through intelligent systems and autonomous AI agents. He brings a unique blend of technical expertise, strategic vision, and entrepreneurial thinking to building the next generation of AI-powered products and organizations.
 
 LinkedIn: <https://www.linkedin.com/in/mo-nuristani/>
+
+### Athmika Vishvesh
+
+Athmika Vishvesh leads technical program management for Intuit's Consumer Group products, including TurboTax, ProTax, and Credit Karma, overseeing an organization of more than 45 TPMs. She also runs engineering operations for an organization of 1,500+ engineers and serves as chief of staff to the SVP of Engineering.
+
+Athmika joined Intuit as a Staff TPM and spent much of the past decade building deep program management expertise on TurboTax. She has led complex programs spanning commerce platform migrations, new product launches, marketing personalization, and foundational data architecture. She is also an active leader in Intuit's program management community, where she shapes craft skills benchmarked against industry standards, mentors emerging program management leaders, and raises the bar for TPM talent.
+
+Before Intuit, Athmika spent eight years at Dell in program and product management. She studied industrial engineering at Georgia Tech and is PMP certified.
 
 ### Krunal Naik
 

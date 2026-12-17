@@ -27,7 +27,7 @@ Speaker bios and session titles are in [session_notes.md](session_notes.md).
 | Name                                 | LI URL                                              |
 |--------------------------------------|-----------------------------------------------------|
 | Veera Kyabarsi (Walmart Global Tech) | <https://www.linkedin.com/in/veera-kyabarsi/>       |
-| Mo Nuristani (Salesforce)            | <https://www.linkedin.com/in/mo-nuristani/>         |
+| Athmika Vishvesh (Intuit)            | <https://www.linkedin.com/in/athmikavishvesh/>      |
 | Krunal Naik (FAANG)                  | <https://www.linkedin.com/in/naikkrunal/>           |
 | Rachel Johnston (GEICO)              | <https://www.linkedin.com/in/brunsrachel/>          |
 | Christopher Sullivan (CarMax)        | <https://www.linkedin.com/in/christophergsullivan/> |
@@ -41,7 +41,7 @@ Speaker bios and session titles are in [session_notes.md](session_notes.md).
 
 - Registration: <https://www.softed.com/tpm-live-december-2026>
 - Schedule and bios: [session_notes.md](session_notes.md)
-- Agenda: session times not published on the page as of 2026-12-02
+- Agenda: published on the SoftEd event page (checked 2026-12-17); session times in session_notes.md
 - Slides:
 - Recordings:
 
