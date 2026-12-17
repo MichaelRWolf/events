@@ -72,6 +72,8 @@ Sponsors listed at the bottom of the event page. Daylite company records are lin
 - Web: <https://tpminstitute.org/>
 - LinkedIn: <https://www.linkedin.com/company/tpminstitute/>
 - What they do: Certification training workshops covering technical fundamentals and project delivery, aimed at leading IT projects to on-time delivery.
+- Leadership: [Om Hashmi, Founder](https://www.linkedin.com/in/omhashmi/) · [Abrar Hashmi, Advisor](https://www.linkedin.com/in/abrarhashmi/) · [David Mantica, Advisor](https://www.linkedin.com/in/david-mantica/)
+- Leadership page: [TPM Institute leadership team](https://tpminstitute.org/about-us/#Leadership%20Team)
 
 ### PMI Carolina Chapter
 
@@ -96,3 +98,19 @@ Sponsors listed at the bottom of the event page. Daylite company records are lin
 - Themes:
 - What changed in my thinking:
 - What I want to share (public-safe):
+
+## Highlights
+
+Based on the latest resume (TTA Job 12428, AI Training Cohorts, June 2026).
+
+### People from this event
+
+- Michael Götz (Celonis): AI operating system and multi-agent layer for TPMs. Why: the resume's focus is AI as a thinking partner and ensemble member, and his team runs AI in day-to-day program work.
+- Christopher Sullivan (CarMax): shared context layers for agentic delivery; built an AI platform. Why: the resume's "learning how teams work when AI is a full participant" is the same problem he is talking about.
+- Veera Kyabarsi (Walmart): AI-powered TPM planning and ML initiatives. Why: a practical AI-in-delivery example that fits the resume's AI-augmented development work.
+
+### Sessions
+
+- 2:30 PM, Michael Götz: "You vs the Agent: Who Should Make the Call?". Why: AI as a decision partner, fits the resume's AI focus.
+- 3:20 PM, Christopher Sullivan: "Durable, Shared Context Layers for Agentic Delivery". Why: shared context across AI agents and teams.
+- 4:10 PM, Veera Kyabarsi: "The AI-Powered TPM". Why: AI in TPM planning and delivery.
