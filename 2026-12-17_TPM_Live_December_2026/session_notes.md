@@ -4,18 +4,35 @@ Times are Eastern. The event runs 12:00 - 5:00 PM ET on Zoom. The page lists eig
 
 ## Sessions
 
-| Time     | Speaker              | Title                                                                                            |
-|----------|----------------------|--------------------------------------------------------------------------------------------------|
-| 12:00 PM | Veera Kyabarsi       | The AI-Powered TPM: Build, Automate, and Multiply Your Impact                                    |
-| 12:30 PM | Krunal Naik          | TPM to Engineering Leadership                                                                    |
-| 1:00 PM  | Rachel Johnston      | After Agile, Iteration Stays - How Program Management Keeps Changing                             |
-| 1:30 PM  | Christopher Sullivan | Durable, Shared Context Layers for Agentic Delivery                                              |
-| 2:00 PM  | Todd Borgmeier       | Architecting the Modern PMO: Leading Through Matrixed Complexity and Tooling Chaos               |
-| 2:30 PM  | Rob Sterry           | The Evolution of the TPM: From Program Management to AI-Enabled Delivery                         |
-| 3:00 PM  | Michael Götz         | You vs the Agent: Who Should Make the Call?                                                      |
-| 3:30 PM  | Debra Siegel         | The First 90 Days: How a program manager with an arts background survived the TPM learning curve |
-| 4:00 PM  | Sarika Chadha        | The Many Flavors of the TPM Role: Building a Career in Technical Program Leadership              |
-| 4:30 PM  | Mo Nuristani         | TBD                                                                                              |
+- 01 · 12:00 PM · Veera Kyabarsi
+  [The AI-Powered TPM: Build, Automate, and Multiply Your Impact](session_notes/01-1200-veera-kyabarsi-the-ai-powered-tpm-build.md)
+
+- 02 · 12:30 PM · Krunal Naik
+  [TPM to Engineering Leadership](session_notes/02-1230-krunal-naik-tpm-to-engineering-leadership.md)
+
+- 03 · 1:00 PM · Rachel Johnston
+  [After Agile, Iteration Stays - How Program Management Keeps Changing](session_notes/03-1300-rachel-johnston-after-agile-iteration-stays-how.md)
+
+- 04 · 1:30 PM · Christopher Sullivan
+  [Durable, Shared Context Layers for Agentic Delivery](session_notes/04-1330-christopher-sullivan-durable-shared-context-layers-for.md)
+
+- 05 · 2:00 PM · Todd Borgmeier
+  [Architecting the Modern PMO: Leading Through Matrixed Complexity and Tooling Chaos](session_notes/05-1400-todd-borgmeier-architecting-the-modern-pmo-leading.md)
+
+- 06 · 2:30 PM · Rob Sterry
+  [The Evolution of the TPM: From Program Management to AI-Enabled Delivery](session_notes/06-1430-rob-sterry-the-evolution-of-the-tpm.md)
+
+- 07 · 3:00 PM · Michael Götz
+  [You vs the Agent: Who Should Make the Call?](session_notes/07-1500-michael-gotz-you-vs-the-agent-who.md)
+
+- 08 · 3:30 PM · Debra Siegel
+  [The First 90 Days: How a program manager with an arts background survived the TPM learning curve](session_notes/08-1530-debra-siegel-the-first-90-days-how.md)
+
+- 09 · 4:00 PM · Sarika Chadha
+  [The Many Flavors of the TPM Role: Building a Career in Technical Program Leadership](session_notes/09-1600-sarika-chadha-the-many-flavors-of-the.md)
+
+- 10 · 4:30 PM · Mo Nuristani
+  [TBD](session_notes/10-1630-mo-nuristani-tbd.md)
 
 ## Bios
 
