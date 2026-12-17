@@ -47,12 +47,12 @@ Speaker bios and session titles are in [session_notes.md](session_notes.md).
 
 ## Sponsors
 
-Sponsors listed at the bottom of the event page. Daylite company records are linked to the project; the Agile Brains LinkedIn link is a search, not a verified page.
+Sponsors listed at the bottom of the event page. Daylite company records are linked to the project; the Agile Brains LinkedIn link is the company page from the clipboard.
 
 ### Agile Brains Consulting Inc
 
 - Web: <https://www.agilebrainsconsulting.com/>
-- LinkedIn: <https://www.linkedin.com/search/results/companies/?keywords=Agile%20Brains%20Consulting> (search)
+- LinkedIn: <https://www.linkedin.com/company/agilebrainsconsulting/>
 - What they do: Enterprise IT consulting, managed services, training and certification, and talent placement.
 
 ### Bluegrass IIBA Chapter
