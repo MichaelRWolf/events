@@ -24,17 +24,17 @@ Page checked 2026-12-17.
 
 Sorted by time. No rooms on the page.
 
-1. 12:10 PM, 30 min, Rob Sterry: [The Evolution of the TPM](sessions/01-1210-rob-sterry-the-evolution-of-the-tpm-notes.md)
-2. 12:40 PM, 20 min, Athmika Vishvesh: [Doer to Driver](sessions/02-1240-athmika-vishvesh-doer-to-driver-notes.md)
-3. 1:00 PM, 30 min, Krunal Naik: [TPM to Engineering Leadership](sessions/03-1300-krunal-naik-tpm-to-engineering-leadership-notes.md)
-4. 1:30 PM, 30 min, Rachel Bruns Johnston: [After Agile, Iteration Stays](sessions/04-1330-rachel-bruns-johnston-after-agile-iteration-stays-notes.md)
-5. 2:00 PM, 20 min, Todd Borgmeier: [Architecting the Modern PMO](sessions/05-1400-todd-borgmeier-architecting-the-modern-pmo-notes.md)
-6. 2:30 PM, 30 min, Michael Götz: [You vs the Agent](sessions/06-1430-michael-gotz-you-vs-the-agent-notes.md)
-7. 3:00 PM, 20 min, Debra Siegel: [The First 90 Days](sessions/07-1500-debra-siegel-the-first-90-days-notes.md)
-8. 3:20 PM, 30 min, Christopher Sullivan: [Durable, Shared Context Layers for Agentic Delivery](sessions/08-1520-christopher-sullivan-durable-shared-context-layers-for-notes.md)
-9. 3:50 PM, 20 min, Sarika Chadha: [The Many Flavors of the TPM Role](sessions/09-1550-sarika-chadha-the-many-flavors-of-the-tpm-role-notes.md)
-10. 4:10 PM, 20 min, Veera Kyabarsi: [The AI-Powered TPM](sessions/10-1610-veera-kyabarsi-the-ai-powered-tpm-notes.md)
-11. 4:30 PM, 20 min, Mo Nuristani and Josh Teter: [Fireside Chat](sessions/11-1630-mo-nuristani-josh-teter-fireside-chat-notes.md)
+1. 12:10 PM, 30 min, Rob Sterry: [The Evolution of the TPM](session_notes/01-1210-rob-sterry-the-evolution-of-the-tpm-notes.md)
+2. 12:40 PM, 20 min, Athmika Vishvesh: [Doer to Driver](session_notes/02-1240-athmika-vishvesh-doer-to-driver-notes.md)
+3. 1:00 PM, 30 min, Krunal Naik: [TPM to Engineering Leadership](session_notes/03-1300-krunal-naik-tpm-to-engineering-leadership-notes.md)
+4. 1:30 PM, 30 min, Rachel Bruns Johnston: [After Agile, Iteration Stays](session_notes/04-1330-rachel-bruns-johnston-after-agile-iteration-stays-notes.md)
+5. 2:00 PM, 20 min, Todd Borgmeier: [Architecting the Modern PMO](session_notes/05-1400-todd-borgmeier-architecting-the-modern-pmo-notes.md)
+6. 2:30 PM, 30 min, Michael Götz: [You vs the Agent](session_notes/06-1430-michael-gotz-you-vs-the-agent-notes.md)
+7. 3:00 PM, 20 min, Debra Siegel: [The First 90 Days](session_notes/07-1500-debra-siegel-the-first-90-days-notes.md)
+8. 3:20 PM, 30 min, Christopher Sullivan: [Durable, Shared Context Layers for Agentic Delivery](session_notes/08-1520-christopher-sullivan-durable-shared-context-layers-for-notes.md)
+9. 3:50 PM, 20 min, Sarika Chadha: [The Many Flavors of the TPM Role](session_notes/09-1550-sarika-chadha-the-many-flavors-of-the-tpm-role-notes.md)
+10. 4:10 PM, 20 min, Veera Kyabarsi: [The AI-Powered TPM](session_notes/10-1610-veera-kyabarsi-the-ai-powered-tpm-notes.md)
+11. 4:30 PM, 20 min, Mo Nuristani and Josh Teter: [Fireside Chat](session_notes/11-1630-mo-nuristani-josh-teter-fireside-chat-notes.md)
 
 ### Session overviews
 
