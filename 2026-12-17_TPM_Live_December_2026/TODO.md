@@ -7,7 +7,7 @@
 
 ## Open, not yet raised as decisions
 
-- [ ] Confirm Rachel's spelling: "Rachel Bruns Johnston" (agenda), "Rachel Johnston" (bio and Daylite), "Rachel Jonhston" (speaker roster)
+- [x] Confirm Rachel's spelling: "Rachel Bruns Johnston" (matches LinkedIn and Daylite)
 - [ ] Add the registration link to `event_notes.md` (not extracted from the page)
 - [ ] Get a session description for the fireside chat (session 11); the page has none
 - [ ] Decide whether to create a Daylite company for Walmart Global Tech (only "Walmart" exists; no exact match)

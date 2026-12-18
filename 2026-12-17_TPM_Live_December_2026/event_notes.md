@@ -127,7 +127,7 @@ With more than 20 years in engineering and technical program management, he has 
 
 Senior Manager, Technical Program Management, GEICO
 
-Rachel Johnston leads technical program managers across AI and Customer Tech teams at GEICO. In this role, she is the portfolio lead for GEICO's AI organization, spanning AIML, infrastructure, generative AI and agentic platforms. This year, GEICO has focused its TPM charter on the company's most complex, highest-risk programs.
+Rachel Bruns Johnston leads technical program managers across AI and Customer Tech teams at GEICO. In this role, she is the portfolio lead for GEICO's AI organization, spanning AIML, infrastructure, generative AI and agentic platforms. This year, GEICO has focused its TPM charter on the company's most complex, highest-risk programs.
 
 Before GEICO, she spent five years at Capital One in agile delivery and technical program leadership, where she spoke at several internal conferences. Earlier, she spent more than four years at Deloitte as a technology consultant and Agile bootcamp trainer, focused on clients in federal civilian space. When not in app build mode in Cursor or working on tech delivery problem solving, she is raising 3 active kids in DC metro area.
 
@@ -232,7 +232,7 @@ His proven track record includes architecting Amazon's third-party data acquisit
 - Daylite project lists sponsor companies beyond the three in Particulars: Agile Brains Consulting Inc., Bluegrass IIBA Chapter, PMI Midlands Chapter, TPM Institute, PMI Carolina Chapter, The Freelance PM Club, IntePros. Confirm which sponsors to list. The page's sponsor section has no names in its text.
 - Daylite project and appointment list David Mantica as Promoter. He is not on the page's speaker roster. Confirm the role.
 - Krunal Naik's company is shown only as "FAANG" on the page.
-- Rachel's name differs across the page: "Rachel Bruns Johnston" (agenda), "Rachel Johnston" (bio), "Rachel Jonhston" (speaker roster). Daylite has "Rachel Johnston". Confirm the spelling.
+- Rachel's name: "Rachel Bruns Johnston", matching her LinkedIn and Daylite. The page's bio and speaker roster spell it differently.
 - Fireside chat (session 11) has no description on the page.
 - Registration link not extracted from the page.
 - Sponsor names are inferred from image file names and link targets, not from visible text.

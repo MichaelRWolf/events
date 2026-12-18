@@ -242,7 +242,7 @@
 2026-12-17T15:56:04 Six chapters, each a different flavor of TPM. 2012-2013: Marketing collateral (Execution). 2013-2015: Live deployment of video telepresence (Deployment in the field). 2015-2019: IT projects (Cross-functional programs). 2019-2021: Sales deal desk solutions (Business partnership). 2021-2025: Engineering products (Scale and leading teams). 2025-today: Solutioning with the customer (Forward-deployed).
 2026-12-17T15:57:40 Forward Deployed Engineering -- Ask her about it. Related to TPM role change.
 2026-12-17T15:57:59 ![Clipboard image](images/clip_20261217_155759.png)
-2026-12-17T15:58:39 Extract recent slide to a table in the output file. Table saved to six_chapters_table.md.
+2026-12-17T15:58:39 Extract recent slide to a table in the output file. Table saved to the output file (inlined below).
 2026-12-17T16:00:16 # My journey: six chapters
 
 Years      | Chapter                               | Flavor of TPM
